@@ -58,4 +58,8 @@ tags:
 - Business Intelligence
 - Embedded Analytics
 - Data Warehouse
+- Analytics
+- Artificial Intelligence
+- Data Platform
+- Enterprise
 ---

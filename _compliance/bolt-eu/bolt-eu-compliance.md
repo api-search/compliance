@@ -1,8 +1,14 @@
 ---
 api_specs:
+- filename: bolt-eu-validateloyaltycard-api-openapi.yml
+  format: yaml
+  label: Bolt ValidateLoyaltyCard API
+  slug: bolt-eu-validateloyaltycard-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bolt-eu/openapi/bolt-eu-validateloyaltycard-api-openapi.yml
 - filename: bolt-eu-genericclient-api-openapi.yml
   format: yaml
-  label: Bolt GenericClient API
+  label: Bolt Generic Client API
   slug: bolt-eu-genericclient-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bolt-eu/openapi/bolt-eu-genericclient-api-openapi.yml
@@ -12,30 +18,6 @@ api_specs:
   slug: bolt-eu-pim-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bolt-eu/openapi/bolt-eu-pim-api-openapi.yml
-- filename: bolt-eu-validateloyaltycard-api-openapi.yml
-  format: yaml
-  label: Bolt ValidateLoyaltyCard API
-  slug: bolt-eu-validateloyaltycard-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bolt-eu/openapi/bolt-eu-validateloyaltycard-api-openapi.yml
-- filename: bolt-eu-bolt-delivery-api-api-openapi.yml
-  format: yaml
-  label: Bolt Delivery API
-  slug: bolt-eu-bolt-delivery-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bolt-eu/openapi/bolt-eu-bolt-delivery-api-api-openapi.yml
-- filename: bolt-eu-bolt-food-api-api-openapi.yml
-  format: yaml
-  label: Bolt Food API
-  slug: bolt-eu-bolt-food-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bolt-eu/openapi/bolt-eu-bolt-food-api-api-openapi.yml
-- filename: bolt-eu-bolt-stores-api-api-openapi.yml
-  format: yaml
-  label: Bolt Stores API
-  slug: bolt-eu-bolt-stores-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bolt-eu/openapi/bolt-eu-bolt-stores-api-api-openapi.yml
 claim_count: 2
 description: ''
 doc:

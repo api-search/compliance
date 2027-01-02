@@ -90,7 +90,7 @@ synthetic: false
 tags:
 - VPN
 - Mesh Networking
-- WireGuard
+- Wire Guard
 - Zero Trust
 - Networking
 - Identity

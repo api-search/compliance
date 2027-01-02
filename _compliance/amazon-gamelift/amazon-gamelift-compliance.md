@@ -116,6 +116,6 @@ tags:
 - Gaming
 - Multiplayer
 - Matchmaking
-- FlexMatch
+- Flex Match
 - FleetIQ
 ---

@@ -55,7 +55,7 @@ synthetic: false
 tags:
 - Cybersecurity
 - Endpoint Security
-- malware-prevention
+- Malware Prevention
 - Ransomware
 - Deep Learning
 - Threat Prevention

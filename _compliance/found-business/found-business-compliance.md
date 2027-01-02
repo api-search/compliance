@@ -81,4 +81,7 @@ tags:
 - Bookkeeping
 - Tax
 - Self-Employed
+- Banking
+- Payments
+- Small Business
 ---

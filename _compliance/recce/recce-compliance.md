@@ -38,7 +38,7 @@ synthetic: false
 tags:
 - Company
 - Artificial Intelligence
-- DataReview
+- Data Review
 - Engineering
 - Software-as-a-Service
 ---

@@ -61,4 +61,8 @@ tags:
 - Legal Tech
 - Software-as-a-Service
 - Fintech
+- Artificial Intelligence
+- Platform
+- Global
+- Compliance
 ---

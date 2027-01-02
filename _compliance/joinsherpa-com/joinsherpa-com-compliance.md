@@ -54,7 +54,7 @@ summary_line: 3 quoted statements, read from Sherpa's own page on 2026-11-09.
 synthetic: false
 tags:
 - Travel
-- eVisa
+- E Visa
 - Airlines
-- TravelTech
+- Travel Tech
 ---

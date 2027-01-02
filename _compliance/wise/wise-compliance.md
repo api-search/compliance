@@ -364,4 +364,5 @@ tags:
 - Banking
 - Multi-Currency
 - Cross-Border Payments
+- Fintech
 ---

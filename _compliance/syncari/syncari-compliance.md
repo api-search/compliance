@@ -89,7 +89,7 @@ synthetic: false
 tags:
 - Company
 - Master Data Management
-- data-unification
+- Data Unification
 - Data Integration
 - iPaaS
 - Data Quality

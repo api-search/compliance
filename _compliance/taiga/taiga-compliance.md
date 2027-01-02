@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: taiga-openapi-generated.yml
+  format: yaml
+  label: Taiga API
+  slug: taiga-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/taiga/openapi/_ae-authored/taiga-openapi-generated.yml
 claim_count: 5
 description: ''
 doc:

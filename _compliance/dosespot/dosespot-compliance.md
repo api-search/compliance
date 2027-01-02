@@ -258,7 +258,7 @@ summary_line: 8 quoted statements, read from DoseSpot's own page on 2026-11-09.
 synthetic: false
 tags:
 - e-Prescribing
-- eRx
+- E RX
 - Healthcare
 - Electronic Health Records
 - Pharmacy

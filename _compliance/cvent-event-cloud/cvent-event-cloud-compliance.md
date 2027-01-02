@@ -439,7 +439,7 @@ tags:
 - Hybrid Events
 - MCP
 - OAuth
-- OnSite
+- On-site
 - OpenAPI
 - Overlays
 - Registration

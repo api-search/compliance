@@ -161,7 +161,7 @@ tags:
 - Care Coordination
 - Carequality
 - Clinical Data
-- CommonWell
+- Common Well
 - Deltas
 - eHealth Exchange
 - Electronic Health Records

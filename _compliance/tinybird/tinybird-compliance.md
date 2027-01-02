@@ -119,4 +119,7 @@ tags:
 - Real-Time
 - SQL
 - Streaming
+- ClickHouse
+- Database
+- Ingestion
 ---

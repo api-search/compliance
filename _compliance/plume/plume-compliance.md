@@ -61,7 +61,7 @@ tags:
 - Network Intelligence
 - Cybersecurity
 - Software-as-a-Service
-- OpenSync
+- Open Sync
 - CPE
 - Connectivity
 ---

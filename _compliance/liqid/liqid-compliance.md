@@ -54,5 +54,5 @@ tags:
 - Asset Management
 - Fintech
 - Germany
-- BaFin
+- BA Fin
 ---

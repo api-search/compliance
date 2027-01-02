@@ -40,6 +40,6 @@ tags:
 - Recruiting
 - Human Resources
 - Software-as-a-Service
-- CandidateConversion
+- Candidate Conversion
 - Job Board
 ---

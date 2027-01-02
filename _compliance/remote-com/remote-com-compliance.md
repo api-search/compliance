@@ -351,4 +351,10 @@ tags:
 - AI Agents
 - Payroll
 - Employee Benefits
+- Applicative Saas
+- Equity Compensation
+- Stock Options
+- Legal Operations
+- Global Compliance
+- Cap Table
 ---

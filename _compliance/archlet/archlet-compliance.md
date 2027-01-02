@@ -40,8 +40,8 @@ tags:
 - Ai Enterprise Software
 - Procurement
 - Sourcing
-- eSourcing
-- eAuctions
+- E-sourcing
+- E Auctions
 - Sourcing Optimization
 - Supply Chain
 - Spend Management

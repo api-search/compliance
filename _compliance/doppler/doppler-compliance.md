@@ -53,7 +53,7 @@ summary_line: 2 quoted statements, read from Doppler's own page on 2026-11-09.
 synthetic: false
 tags:
 - Secrets Management
-- SecretOps
+- Secret Ops
 - DevOps
 - Configuration Management
 - Security

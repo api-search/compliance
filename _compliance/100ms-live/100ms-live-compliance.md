@@ -102,7 +102,7 @@ method: harvested
 model: claude-haiku-5-5
 name: 100ms
 provenance_date: '2026-11-09'
-provider_name: 100ms
+provider_name: 100ms.live
 provider_slug: 100ms-live
 slug: 100ms-live-compliance
 source_date: '2026-11-09'

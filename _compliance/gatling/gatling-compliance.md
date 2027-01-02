@@ -56,4 +56,6 @@ tags:
 - Load Testing
 - Performance Testing
 - Testing
+- Open Source
+- Scala
 ---

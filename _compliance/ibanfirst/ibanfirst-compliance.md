@@ -105,11 +105,11 @@ tags:
 - Foreign Exchange
 - B2B Payments
 - Treasury
-- Multi‑Currency Accounts
+- Multi-Currency Accounts
 - SEPA
 - PSD2
 - Open Banking
-- currency-risk-management
+- Currency Risk Management
 - Webhook
 - MCP
 - Belgium

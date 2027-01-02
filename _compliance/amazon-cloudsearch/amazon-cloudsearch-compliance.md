@@ -90,7 +90,7 @@ summary_line: 5 quoted statements, read from Amazon CloudSearch's own page on 20
 synthetic: false
 tags:
 - Amazon Web Services
-- CloudSearch
+- Cloud Search
 - Search
 - Full-Text Search
 - Managed

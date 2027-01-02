@@ -5,7 +5,7 @@ api_specs:
   label: Pantheon REST API
   slug: pantheon-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/pantheon/openapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/pantheon/refs/heads/main/openapi.yml
 claim_count: 3
 description: ''
 doc:
@@ -60,7 +60,7 @@ stated_fields:
 summary_line: 3 quoted statements, read from Pantheon's own page on 2026-11-10.
 synthetic: false
 tags:
-- WebOps
+- Web Ops
 - WordPress
 - Drupal
 - CMS

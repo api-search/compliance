@@ -44,7 +44,7 @@ api_specs:
   url: https://artifacts.apis.io/digio/openapi/digio-user-api-openapi.yml
 - filename: digio-e-sign-api-openapi.yml
   format: yaml
-  label: Digio e Sign API
+  label: Digiotech Solutions Private Limited e Sign API
   slug: digio-e-sign-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/digio/openapi/digio-e-sign-api-openapi.yml
@@ -86,7 +86,7 @@ method: harvested
 model: claude-haiku-5-5
 name: Digio
 provenance_date: '2026-11-09'
-provider_name: Digio
+provider_name: Digiotech Solutions Private Limited
 provider_slug: digio
 slug: digio-compliance
 source_date: '2026-11-09'
@@ -105,7 +105,7 @@ tags:
 - E-Signature
 - KYC
 - eNACH
-- eMandate
+- E Mandate
 - Digital Signature
 - India
 - Fintech

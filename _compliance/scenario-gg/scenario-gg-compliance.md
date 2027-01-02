@@ -46,7 +46,7 @@ tags:
 - 3D Assets
 - Custom Model Training
 - LoRA
-- ControlNet
+- Control Net
 - Creative AI
 - Asset Pipeline
 ---
